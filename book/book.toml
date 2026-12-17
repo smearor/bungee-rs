@@ -1,0 +1,12 @@
+[book]
+title = "bungee-rs Documentation"
+authors = ["Andreas Schaeffer <hanack@nooblounge.net>"]
+language = "en"
+src = "src"
+
+[output.html]
+git-repository-url = "https://github.com/smearor/bungee-rs"
+additional-js = ["smearor.js"]
+default-theme = "coal"
+preferred-dark-theme = "coal"
+additional-css = ["smearor.css"]

@@ -1,0 +1,27 @@
+[package]
+name = "bungee"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+homepage.workspace = true
+description = "The Bungee typeface as embedded font constants - a chromatic urban-signage display family by David Jonathan Ross, SIL Open Font License."
+
+[features]
+default = []
+regular = []
+inline = []
+shade = []
+outline = []
+hairline = []
+rotated-regular = []
+rotated-inline = []
+rotated-shade = []
+rotated-outline = []
+rotated = ["rotated-regular", "rotated-inline", "rotated-shade", "rotated-outline"]
+all = ["regular", "inline", "shade", "outline", "hairline", "rotated"]
+
+[dependencies]
+smearor-commons-font.workspace = true

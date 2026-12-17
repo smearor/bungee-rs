@@ -1,0 +1,15 @@
+[workspace]
+members = ["crates/*"]
+resolver = "3"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.98.0"
+license = "MIT"
+authors = ["Andreas Schaeffer <hanack@nooblounge.net>"]
+repository = "https://github.com/smearor/bungee-rs"
+homepage = "https://github.com/smearor/bungee-rs"
+
+[workspace.dependencies]
+smearor-commons-font = { git = "https://github.com/smearor/smearor-commons.git" }
